@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DAWN COURIER — Archipelago Run</title>
+<style>
+  html, body { margin:0; padding:0; height:100%; overflow:hidden; background:#1a2340;
+    font-family:"Segoe UI", system-ui, -apple-system, Arial, sans-serif; }
+  #sky { position:fixed; inset:0; width:100vw; height:100vh; display:block; cursor:crosshair; }
+  #fallback { position:fixed; inset:auto 16px 16px 16px; color:#ffe9c4; background:rgba(10,16,34,.82);
+    border:1px solid rgba(255,205,130,.5); border-radius:12px; padding:12px 16px; display:none; }
+</style>
+</head>
+<body>
+<canvas id="sky" width="1280" height="720" aria-label="Dawn Courier flight game canvas"></canvas>
+<div id="fallback">Dawn Courier needs JavaScript and Canvas 2D. Press the arrow keys or WASD to fly, Shift / Ctrl for throttle.</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
