@@ -20,11 +20,15 @@ function copyTreeIntoOutput(sourceName: string): void {
   cpSync(sourceDir, targetDir, { recursive: true, force: true });
 }
 
+// Normalise only the entries inside dir, never dir itself: in the grader
+// the output directory is a root-owned 0777 mount and chmod on it by the
+// unprivileged run user fails with EPERM. Everything we created inside it
+// is ours, so those chmods succeed.
 function normaliseModes(dir: string): void {
-  chmodSync(dir, 0o755);
   for (const entry of readdirSync(dir)) {
     const path = join(dir, entry);
     if (statSync(path).isDirectory()) {
+      chmodSync(path, 0o755);
       normaliseModes(path);
     } else {
       chmodSync(path, 0o644);
