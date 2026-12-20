@@ -1,5 +1,11 @@
 # DAWN COURIER — Archipelago Run
 
+[![make.fun · best-flight-game-20261219-1200](https://make.fun/badge/best-flight-game-20261219-1200.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261219-1200/ArwaniSuhud/flight-dawn-20261219/rank.svg)](https://make.fun/bounty/best-flight-game-20261219-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261219-1200/ArwaniSuhud/flight-dawn-20261219/reward.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+
+Entry for the make.fun bounty [best-flight-game-20261219-1200](https://make.fun/bounty/best-flight-game-20261219-1200).
+
 A dawn delivery flight over a small island archipelago, built as a single
 static web page: Canvas 2D, ES modules, procedural WebAudio, no assets,
 no network requests, no build step.
